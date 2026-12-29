@@ -1,0 +1,7 @@
+*
+!run.sh
+!lab[1-8]/
+lab*/**
+!lab*/*.sh
+!lab2/storage.py
+!lab5/terminal.py

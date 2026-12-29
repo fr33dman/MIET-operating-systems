@@ -1,0 +1,18 @@
+.idea
+.DS_Store
+
+old/
+lectures/
+*.docx
+answers
+*.xls
+
+
+# Methodical instructions for the laboratory assignments
+!lab[1-8]/task.docx
+
+# Вывод лабораторных работ
+lab*/results/
+
+/.scripts/report.py
+/reports/
